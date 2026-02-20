@@ -20,6 +20,7 @@ output/
 outputs/
 *.zip
 submission*.csv
+*.csv
 
 # Secrets
 .env
